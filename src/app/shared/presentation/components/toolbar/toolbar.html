@@ -1,0 +1,14 @@
+<mat-toolbar color="primary" role="banner" aria-label="Application toolbar">
+  <div class="toolbar-left">
+    <img src="assets/logo.png" alt="GreenTechHub logo" height="40"/>
+    <span>{{ 'toolbar.title' | translate }}</span>
+  </div>
+  <div class="toolbar-right">
+    <button mat-button
+            aria-label="Switch to English"
+            (click)="changeLanguage('en')">EN</button>
+    <button mat-button
+            aria-label="Switch to Spanish"
+            (click)="changeLanguage('es')">ES</button>
+  </div>
+</mat-toolbar>

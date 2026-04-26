@@ -1,0 +1,20 @@
+{
+  "toolbar": {
+    "title": "GreenTechHub"
+  },
+  "catalogue": {
+    "title": "Catálogo de Recursos de Programación"
+  },
+  "card": {
+    "topics": "Temas",
+    "levels": "Niveles",
+    "types": "Tipos",
+    "goToWebsite": "Ir al Sitio Web",
+    "shareResource": "Compartir Recurso"
+  },
+  "footer": {
+    "copyright": "Copyright © 2025 GreenTechHub. Todos los derechos reservados.",
+    "developedBy": "Desarrollado por Briguite Carhuaz - u20241d932"
+  }
+}
+

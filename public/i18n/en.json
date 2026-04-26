@@ -1,0 +1,19 @@
+{
+  "toolbar": {
+    "title": "GreenTechHub"
+  },
+  "catalogue": {
+    "title": "Coding Resources Catalogue"
+  },
+  "card": {
+    "topics": "Topics",
+    "levels": "Levels",
+    "types": "Types",
+    "goToWebsite": "Go To Website",
+    "shareResource": "Share Resource"
+  },
+  "footer": {
+    "copyright": "Copyright © 2025 GreenTechHub. All rights reserved.",
+    "developedBy": "Developed by Briguite Carhuaz - u20241d932"
+  }
+}

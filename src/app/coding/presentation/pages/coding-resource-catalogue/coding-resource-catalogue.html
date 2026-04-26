@@ -1,0 +1,15 @@
+<main class="catalogue-container" aria-label="Coding Resources Catalogue">
+  <h1>{{ 'catalogue.title' | translate }}</h1>
+
+  @if (state.loading()) {
+    <div class="spinner-container">
+      <mat-progress-spinner mode="indeterminate" aria-label="Loading resources"/>
+    </div>
+  } @else {
+    <div class="cards-grid">
+      @for (resource of state.resources(); track resource.id) {
+        <app-coding-resource-card [resource]="resource"/>
+      }
+    </div>
+  }
+</main>

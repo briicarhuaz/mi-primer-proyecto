@@ -1,0 +1,48 @@
+<mat-card role="article" [attr.aria-label]="resource().description">
+  <mat-card-header>
+    <img [src]="'https://www.google.com/s2/favicons?domain=' + resource().url + '&sz=64'"
+         [alt]="resource().description + ' logo'"
+         height="64"
+         width="64"/>
+  </mat-card-header>
+
+  <mat-card-content>
+    <h2>{{ resource().description }}</h2>
+
+    <p><strong>{{ 'card.types' | translate }}:</strong></p>
+    <mat-chip-set aria-label="Types">
+      @for (type of resource().types; track type) {
+        <mat-chip>{{ type }}</mat-chip>
+      }
+    </mat-chip-set>
+
+    <p><strong>{{ 'card.topics' | translate }}:</strong></p>
+    <mat-chip-set aria-label="Topics">
+      @for (topic of resource().topics; track topic) {
+        <mat-chip>{{ topic }}</mat-chip>
+      }
+    </mat-chip-set>
+
+    <p><strong>{{ 'card.levels' | translate }}:</strong></p>
+    <mat-chip-set aria-label="Levels">
+      @for (level of resource().levels; track level) {
+        <mat-chip>{{ level }}</mat-chip>
+      }
+    </mat-chip-set>
+  </mat-card-content>
+
+  <mat-card-actions>
+    <button mat-button
+            color="primary"
+            aria-label="Go to website"
+            (click)="goToWebsite()">
+      {{ 'card.goToWebsite' | translate }}
+    </button>
+    <button mat-button
+            color="accent"
+            aria-label="Share resource"
+            (click)="shareResource()">
+      {{ 'card.shareResource' | translate }}
+    </button>
+  </mat-card-actions>
+</mat-card>
